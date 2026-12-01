@@ -32,20 +32,20 @@ babel = "2.18.0"
 
 colanderalchemy = "0.3.4"
 deform = "2.0.15"
-geoalchemy2 = "0.20.0"
+geoalchemy2 = "0.21.0"
 geojson = "3.3.0"
 lingua = "4.16.2"
-psycopg = { version = "3.3.8", extras = ["binary"], optional = true }
+psycopg = { version = "3.3.9", extras = ["binary"], optional = true }
 psycopg2 = { version = "2.9.13", optional = true }
 psycopg2-binary = { version = "2.9.13", optional = true }
 pyramid = "2.1"
 pyramid-beaker = "0.9"
 pyramid-chameleon = "0.3"
-pyramid-jinja2 = "2.10.1"
+pyramid-jinja2 = "2.11"
 pyproj = "3.8.0"
 shapely = "2.2.0"
 sqlalchemy = "2.1.8"
-zope-sqlalchemy = "4.1"
+zope-sqlalchemy = "4.2"
 requests = "2.34.2"
 setuptools = "80.10.2"
 
@@ -60,7 +60,7 @@ prospector-profile-utils = "1.27.0"
 webtest = "3.0.7"
 sphinx = "9.2.0"
 sphinx-rtd-theme = "3.1.0"
-types-requests = "2.33.0.20261006"
+types-requests = "2.33.0.20261030"
 pytest = "9.2.0"
 cookiecutter = "2.7.1"
 ruff = "0.17.3"
