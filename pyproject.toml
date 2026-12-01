@@ -50,7 +50,7 @@ requests = "2.34.2"
 setuptools = "80.10.2"
 
 [tool.poetry.group.dev.dependencies]
-prospector = { version = "1.20.0", extras = [
+prospector = { version = "1.20.1", extras = [
   "with-bandit",
   "with-mypy",
   "with-pyroma", "with_ruff", "with_pyroma"
@@ -63,8 +63,8 @@ sphinx-rtd-theme = "3.1.0"
 types-requests = "2.33.0.20261030"
 pytest = "9.2.0"
 cookiecutter = "2.7.1"
-ruff = "0.17.3"
-pylint = "4.1.3"
+ruff = "0.17.6"
+pylint = "4.1.4"
 
 [tool.poetry.extras]
 psycopg-binary = ["psycopg"]
