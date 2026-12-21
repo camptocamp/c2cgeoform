@@ -70,9 +70,9 @@ def includeme(config: pyramid.config.Configurator) -> None:
     try:
         config.include("pyramid_beaker")  # use Beaker for session storage
     except ModuleNotFoundError:
-        logger.info(
-            """Unable to include pyramid_beaker this probably mean that he is not installer.
-This is not an issue it you don't need to upload files with the forms, it you need it you should install
+        logger.warning(
+            """Unable to include pyramid_beaker this probably means that it is not installed.
+This is not an issue if you don't need to upload files with the forms, if you need it you should install
 c2cgeoform with the upload extra (pip install c2cgeoform[upload])"""
         )
 
