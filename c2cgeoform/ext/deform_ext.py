@@ -986,7 +986,8 @@ class RecaptchaWidget(MappingWidget):  # type: ignore[misc]
         # get the verification token that is inserted into a hidden input
         # field created by the reCaptcha script. the value is available in
         # `pstruct` because we are inheriting from `MappingWidget`.
-        response = pstruct.get("g-recaptcha-response") or ""
+        token = pstruct.get("g-recaptcha-response")
+        response = token if isinstance(token, str) else ""
         if not response:
             raise Invalid(field.schema, _("Please verify that you are a human!"), pstruct)
         assert self.request is not None
