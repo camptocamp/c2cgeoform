@@ -1,4 +1,4 @@
-# Copyright (c) 2026
+# Copyright (c) 2026-2027
 from sqlalchemy import Column, Integer, LargeBinary, Text
 from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import scoped_session, sessionmaker

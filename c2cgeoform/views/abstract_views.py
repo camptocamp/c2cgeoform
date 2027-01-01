@@ -1,4 +1,4 @@
-# Copyright (c) 2026
+# Copyright (c) 2026-2027
 import logging
 from collections.abc import Callable
 from typing import (

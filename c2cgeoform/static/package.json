@@ -9,25 +9,25 @@
   },
   "private": true,
   "dependencies": {
-    "@babel/core": "7.29.13",
+    "@babel/core": "7.29.21",
     "@babel/plugin-proposal-optional-chaining": "7.21.0",
     "@babel/polyfill": "7.12.1",
-    "@babel/preset-env": "7.29.14",
+    "@babel/preset-env": "7.29.20",
     "babel-loader": "10.1.1",
     "clean-webpack-plugin": "4.0.0",
     "html-webpack-plugin": "5.6.8",
-    "webpack": "5.113.0",
-    "webpack-cli": "7.3.1",
-    "webpack-dev-server": "6.1.0",
+    "webpack": "5.114.3",
+    "webpack-cli": "7.3.4",
+    "webpack-dev-server": "6.4.1",
     "whatwg-fetch": "3.6.20"
   },
   "devDependencies": {
     "css-loader": "7.1.5",
     "mini-css-extract-plugin": "2.10.2",
-    "sass": "1.108.2",
+    "sass": "1.109.0",
     "ol": "10.11.0",
     "proj4": "2.23.0",
-    "sass-loader": "17.1.1",
+    "sass-loader": "17.2.0",
     "style-loader": "4.0.0"
   }
 }
