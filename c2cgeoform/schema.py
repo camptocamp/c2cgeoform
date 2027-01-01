@@ -1,4 +1,4 @@
-# Copyright (c) 2026
+# Copyright (c) 2026-2027
 from functools import partial
 from typing import Any, cast
 
